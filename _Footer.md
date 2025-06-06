@@ -1,1 +1,1 @@
-©2023 SCP Program Development Studios
+All code was made by 10minecraft29
